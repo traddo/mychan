@@ -1,27 +1,27 @@
 {
-  "version": "0.3.6",
-  "notes": "默认进今日分解、图表更新到 0.6.10、通达信换股更快、指数开盘价修正",
-  "pub_date": "2026-11-25T08:12:05Z",
+  "version": "0.4.0",
+  "notes": "Windows 版：通达信新增缠析雷达、图上标出结构事件、周期按交易时段合成、指数量柱画成交额",
+  "pub_date": "2026-11-30T01:17:52Z",
   "platforms": {
     "windows-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRNG5vQThyam5LblM1T1AyWG5xdFNoUU5yZnVxcmlHcTUwMy9vV1RGeU15ZjFobWNiWEpibnJqejhSZE4rQ1EyRnJIY2JIekxoUmlNOHBVRUNCaitkdElKMHg5dU83N2dZPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk1NTk0MzE1CWZpbGU6Y2hhbnhpXzAuMy42X3g2NC1zZXR1cC5leGUKSWdxNTdMU1Q4QWNHcldSQkQyUjdHRldMWmF0QjVtMU5HVVJOaWxjTFRiNlZkZHJ1Mk9FL3BCaVlYbHhQS0RCeFNHOHlzb3AvV3QxcittVlJhRXNWRGc9PQo=",
-      "url": "https://gitee.com/doo8w/mychan/releases/download/v0.3.6/chanxi_0.3.6_x64-setup.exe"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRNG5vQThyam5LblhXR1NWd1B0VGxFeDJ6TW5NV2crbUZFZ1UwR1dBSnVjamNsUGR6K2JsQU1LYUlYbk5wcHN6U3M0dDN2dWIrNkowcXYwUnQ5di9GOU40Qi9nVFJySWdnPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk1OTk5NTYxCWZpbGU6Y2hhbnhpXzAuNC4wX3g2NC1zZXR1cC5leGUKMTNkSElVMEtBTTlPdU1iaTYxVktTM1podzlXdDQ0cWVjWEJnL2o1ci9PaW16R0FIbkhEbXpVeWtPZGhGeEdDUE9rZFBHcVVnZXU4aTVnUnpQTXhIQUE9PQo=",
+      "url": "https://gitee.com/doo8w/mychan/releases/download/v0.4.0/chanxi_0.4.0_x64-setup.exe"
     },
     "windows-x86_64-nsis": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRNG5vQThyam5LblM1T1AyWG5xdFNoUU5yZnVxcmlHcTUwMy9vV1RGeU15ZjFobWNiWEpibnJqejhSZE4rQ1EyRnJIY2JIekxoUmlNOHBVRUNCaitkdElKMHg5dU83N2dZPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk1NTk0MzE1CWZpbGU6Y2hhbnhpXzAuMy42X3g2NC1zZXR1cC5leGUKSWdxNTdMU1Q4QWNHcldSQkQyUjdHRldMWmF0QjVtMU5HVVJOaWxjTFRiNlZkZHJ1Mk9FL3BCaVlYbHhQS0RCeFNHOHlzb3AvV3QxcittVlJhRXNWRGc9PQo=",
-      "url": "https://gitee.com/doo8w/mychan/releases/download/v0.3.6/chanxi_0.3.6_x64-setup.exe"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRNG5vQThyam5LblhXR1NWd1B0VGxFeDJ6TW5NV2crbUZFZ1UwR1dBSnVjamNsUGR6K2JsQU1LYUlYbk5wcHN6U3M0dDN2dWIrNkowcXYwUnQ5di9GOU40Qi9nVFJySWdnPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk1OTk5NTYxCWZpbGU6Y2hhbnhpXzAuNC4wX3g2NC1zZXR1cC5leGUKMTNkSElVMEtBTTlPdU1iaTYxVktTM1podzlXdDQ0cWVjWEJnL2o1ci9PaW16R0FIbkhEbXpVeWtPZGhGeEdDUE9rZFBHcVVnZXU4aTVnUnpQTXhIQUE9PQo=",
+      "url": "https://gitee.com/doo8w/mychan/releases/download/v0.4.0/chanxi_0.4.0_x64-setup.exe"
     }
   },
   "mandatory": false,
   "installers": {
     "windows-x86_64": {
-      "name": "chanxi_0.3.6_x64-setup.exe",
-      "url": "https://gitee.com/doo8w/mychan/releases/download/v0.3.6/chanxi_0.3.6_x64-setup.exe",
+      "name": "chanxi_0.4.0_x64-setup.exe",
+      "url": "https://gitee.com/doo8w/mychan/releases/download/v0.4.0/chanxi_0.4.0_x64-setup.exe",
       "mirrors": [
-        "https://github.com/traddo/mychan/releases/download/v0.3.6/chanxi_0.3.6_x64-setup.exe"
+        "https://github.com/traddo/mychan/releases/download/v0.4.0/chanxi_0.4.0_x64-setup.exe"
       ],
-      "size": 6234028,
-      "sha256": "2ed3486fb61819b3e6f4d2702cb626da4385b92b4b7b46351001d46adadd6032"
+      "size": 6547017,
+      "sha256": "9be3799e740c5b14b63467bb5f4d780dfcedbd53b181bb098a9ebafa3f4a6c80"
     }
   }
 }
