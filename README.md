@@ -19,7 +19,7 @@
 
 ## 下载
 
-版本：v0.4.1｜发布日期：2026-12-01
+版本：v0.4.2｜发布日期：2026-12-08
 
 到 [Releases](../../releases) 取最新版。**装上就能用**，分解引擎随包附带，
 不用另外配置任何东西。
@@ -27,13 +27,13 @@
 > 点下表里的链接直接下载。（[Releases](../../releases) 页面里那一堆 `.zip` 和 `.sig`
 > 是应用自动更新用的，不用管。）
 
-| 你的系统 | 点击下载（v0.4.1） |
+| 你的系统 | 点击下载（v0.4.2） |
 |---|---|
-| Windows 10 及以上 | [chanxi_0.4.1_x64-setup.exe](https://gitee.com/doo8w/mychan/releases/download/v0.4.1/chanxi_0.4.1_x64-setup.exe) ｜ [GitHub 镜像](https://github.com/traddo/mychan/releases/download/v0.4.1/chanxi_0.4.1_x64-setup.exe) |
-| macOS（2020 年后的 Mac，M1/M2/M3…） | [chanxi_0.4.1_aarch64.dmg](https://gitee.com/doo8w/mychan/releases/download/v0.4.1/chanxi_0.4.1_aarch64.dmg) ｜ [GitHub 镜像](https://github.com/traddo/mychan/releases/download/v0.4.1/chanxi_0.4.1_aarch64.dmg) |
-| macOS（更早的 Intel Mac） | [chanxi_0.4.1_x64.dmg](https://gitee.com/doo8w/mychan/releases/download/v0.4.1/chanxi_0.4.1_x64.dmg) ｜ [GitHub 镜像](https://github.com/traddo/mychan/releases/download/v0.4.1/chanxi_0.4.1_x64.dmg) |
-| Linux（Ubuntu / Debian 等） | [chanxi_0.4.1_amd64.deb](https://gitee.com/doo8w/mychan/releases/download/v0.4.1/chanxi_0.4.1_amd64.deb) ｜ [GitHub 镜像](https://github.com/traddo/mychan/releases/download/v0.4.1/chanxi_0.4.1_amd64.deb) |
-| Linux（其他发行版，免安装） | [chanxi_0.4.1_amd64.AppImage](https://gitee.com/doo8w/mychan/releases/download/v0.4.1/chanxi_0.4.1_amd64.AppImage) ｜ [GitHub 镜像](https://github.com/traddo/mychan/releases/download/v0.4.1/chanxi_0.4.1_amd64.AppImage) |
+| Windows 10 及以上 | [chanxi_0.4.2_x64-setup.exe](https://gitee.com/doo8w/mychan/releases/download/v0.4.2/chanxi_0.4.2_x64-setup.exe) ｜ [GitHub 镜像](https://github.com/traddo/mychan/releases/download/v0.4.2/chanxi_0.4.2_x64-setup.exe) |
+| macOS（2020 年后的 Mac，M1/M2/M3…） | [chanxi_0.4.2_aarch64.dmg](https://gitee.com/doo8w/mychan/releases/download/v0.4.2/chanxi_0.4.2_aarch64.dmg) ｜ [GitHub 镜像](https://github.com/traddo/mychan/releases/download/v0.4.2/chanxi_0.4.2_aarch64.dmg) |
+| macOS（更早的 Intel Mac） | [chanxi_0.4.2_x64.dmg](https://gitee.com/doo8w/mychan/releases/download/v0.4.2/chanxi_0.4.2_x64.dmg) ｜ [GitHub 镜像](https://github.com/traddo/mychan/releases/download/v0.4.2/chanxi_0.4.2_x64.dmg) |
+| Linux（Ubuntu / Debian 等） | [chanxi_0.4.2_amd64.deb](https://gitee.com/doo8w/mychan/releases/download/v0.4.2/chanxi_0.4.2_amd64.deb) ｜ [GitHub 镜像](https://github.com/traddo/mychan/releases/download/v0.4.2/chanxi_0.4.2_amd64.deb) |
+| Linux（其他发行版，免安装） | [chanxi_0.4.2_amd64.AppImage](https://gitee.com/doo8w/mychan/releases/download/v0.4.2/chanxi_0.4.2_amd64.AppImage) ｜ [GitHub 镜像](https://github.com/traddo/mychan/releases/download/v0.4.2/chanxi_0.4.2_amd64.AppImage) |
 
 国内用左边的链接（Gitee）更快；打不开时用右边的 GitHub 镜像。
 
@@ -94,7 +94,7 @@ Windows 安装包未购买代码签名证书，可能遇到两种情况，都是
 
 以 **1 分钟**数据为基础。正式版股票池（通达信）目前最多 **20 只**，上限由服务端下发；MT4、CSV 不限数量、不占这份额度，样例不占额度；邀请解锁规则不变。累计 10 位受邀人各自连续 5 个有效日打开「今日分解」并完成绘制确认后，解除这份数量限制；各人可错峰完成，已达标资格不因后续断日清零，自动刷新不计作奖励有效日。
 
-行情文件、画线和笔记保存在本机。登录后会发送之后完成的正式练习最小结果，不补传历史练习；可关闭的使用情况统计只记导入、刷新等动作的成败与固定类别，不发送文件路径、品种代码、错误原文或行情内容。确认隐私说明 1.9 后，登录后发送的新意见会关联提交时的账号，账号邮箱仅供管理员处理对应意见使用，不会显示在公开页面或 App 的对话回包中；未登录时匿名发送，历史意见不补关联。尚未确认 1.9，或只更新功能模块且不支持该告知的旧版 App，继续匿名发送。完整范围见 App 的「设置 → 基础信息 → 隐私」。
+行情文件、画线和笔记保存在本机。登录后会发送之后完成的正式练习最小结果，不补传历史练习；可关闭的使用情况统计只记导入、刷新等动作的成败与固定类别，不发送文件路径、品种代码、错误原文或行情内容。确认隐私说明 1.9 后，登录后发送的新意见会关联提交时的账号，账号邮箱仅供管理员处理对应意见使用，不会显示在公开页面或 App 的对话回包中；未登录时匿名发送，历史意见不补关联。尚未确认 1.9，或只更新功能模块且不支持该告知的旧版 App，继续匿名发送。完整范围见 App 的「设置 → 通用 → 隐私」。
 
 数据较长时默认分析最近两年，界面会写明截取了哪一段。
 
