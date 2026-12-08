@@ -1,91 +1,91 @@
 {
-  "version": "0.4.1",
-  "notes": "盘后选股、大盘分解、学习练习合成一组、股票池额度",
-  "pub_date": "2026-12-01T03:15:45Z",
+  "version": "0.4.2",
+  "notes": "界面统一、深浅主题、自动升级、升级提示与升级日志",
+  "pub_date": "2026-12-08T15:00:00+08:00",
   "platforms": {
     "darwin-aarch64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRNG5vQThyam5LblgwSnhYNTRUWXlNUDN4WHkzVy9ZNGJUQm5MNWxuWWhwSlZjL1F1Y3FaU2xBN0xMd1NkQnJaN0hBck9jeGo0bnFXQ0pqV1dvR084ZkpVcFN5RVdJQWdrPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2MDkzNzQ4CWZpbGU6Y2hhbnhpXzAuNC4xX2FhcmNoNjQuYXBwLnRhci5negpNSHVnTnIzYXhCV2RzZ0p3ZVB5Z0NiMDlWeUhYVU5YWnVJSGFiVjVsTXdtVzZyTFVEREdBRWRJcXZqYzl0L3dQTTNMaWJMc2JybHN5Z2ptNHlDbG5Edz09Cg==",
-      "url": "https://gitee.com/doo8w/mychan/releases/download/v0.4.1/chanxi_0.4.1_aarch64.app.tar.gz"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRNG5vQThyam5LblVNR3BHaUJkaWlSYm5YVDhjaDZ0MnlNajBsczFUTlp3RzN3RkRRWlhsV1h0dkh3N1VXUHNHRURUVjVsUUsvUlI2K2JWYnNyQVdmalF2bnlsajNoRVFZPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2NzAwMTA5CWZpbGU6Y2hhbnhpXzAuNC4yX2FhcmNoNjQuYXBwLnRhci5negpZUEZzbmh0U2d3Q2t3eVRCVmN5SDU3Y0ZTUlhMbkN6dnBoSWxHay8wL3VReGM1OFpmQlUvdWZpczhDRUdVbndaNTUyZk9rZXlwMkdVRS9DclNtbkZEdz09Cg==",
+      "url": "https://gitee.com/doo8w/mychan/releases/download/v0.4.2/chanxi_0.4.2_aarch64.app.tar.gz"
     },
     "darwin-aarch64-app": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRNG5vQThyam5LblgwSnhYNTRUWXlNUDN4WHkzVy9ZNGJUQm5MNWxuWWhwSlZjL1F1Y3FaU2xBN0xMd1NkQnJaN0hBck9jeGo0bnFXQ0pqV1dvR084ZkpVcFN5RVdJQWdrPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2MDkzNzQ4CWZpbGU6Y2hhbnhpXzAuNC4xX2FhcmNoNjQuYXBwLnRhci5negpNSHVnTnIzYXhCV2RzZ0p3ZVB5Z0NiMDlWeUhYVU5YWnVJSGFiVjVsTXdtVzZyTFVEREdBRWRJcXZqYzl0L3dQTTNMaWJMc2JybHN5Z2ptNHlDbG5Edz09Cg==",
-      "url": "https://gitee.com/doo8w/mychan/releases/download/v0.4.1/chanxi_0.4.1_aarch64.app.tar.gz"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRNG5vQThyam5LblVNR3BHaUJkaWlSYm5YVDhjaDZ0MnlNajBsczFUTlp3RzN3RkRRWlhsV1h0dkh3N1VXUHNHRURUVjVsUUsvUlI2K2JWYnNyQVdmalF2bnlsajNoRVFZPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2NzAwMTA5CWZpbGU6Y2hhbnhpXzAuNC4yX2FhcmNoNjQuYXBwLnRhci5negpZUEZzbmh0U2d3Q2t3eVRCVmN5SDU3Y0ZTUlhMbkN6dnBoSWxHay8wL3VReGM1OFpmQlUvdWZpczhDRUdVbndaNTUyZk9rZXlwMkdVRS9DclNtbkZEdz09Cg==",
+      "url": "https://gitee.com/doo8w/mychan/releases/download/v0.4.2/chanxi_0.4.2_aarch64.app.tar.gz"
     },
     "darwin-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRNG5vQThyam5LblhTUDNTd24rZ1ZvbHZNRUNQYkpnRCtHdTh0b1lYTEF3bGowZzlrR3BGdmlDWTJNZUJqQy9zT0Q0NWMzWlBQMUJsUWliWmxwaXBxWlM3SG1WQWdFSkE4PQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2MDkzNzQ5CWZpbGU6Y2hhbnhpXzAuNC4xX3g2NC5hcHAudGFyLmd6CjNtcHJCRDBwQTQ1elN1WmsrMERXNVdPUEZmN3lGL1lheGJqd1NwaFN0MGg1U29uRjU4OEhiRlh5UUxiSWZoUDF2S1RhU0JwaVdoeDdlOUpmWm9JL0JnPT0K",
-      "url": "https://gitee.com/doo8w/mychan/releases/download/v0.4.1/chanxi_0.4.1_x64.app.tar.gz"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRNG5vQThyam5LblN4c1o5cDQvSE8rbm5HbkkxaTZ5ajdwU0Rsa1VJeHJwdXhVbUV4elZSeE1kTDA2Um5VSXpIWlVUT1h5RDY1TFVBS1FHbEpWRzhnL0VZRHIwOEhaUHdvPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2NzAwMTA5CWZpbGU6Y2hhbnhpXzAuNC4yX3g2NC5hcHAudGFyLmd6ClBuVDFId3dld3JCeWpYVi9VMWd4NDVHMnV0QmthcDhnTVIxb3RpOVVHN2RIcVFnVGRZSk9BQUdlY1hmN05Sa2NiVndQd1RzNGwzYlREc2xNY0k0WkN3PT0K",
+      "url": "https://gitee.com/doo8w/mychan/releases/download/v0.4.2/chanxi_0.4.2_x64.app.tar.gz"
     },
     "darwin-x86_64-app": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRNG5vQThyam5LblhTUDNTd24rZ1ZvbHZNRUNQYkpnRCtHdTh0b1lYTEF3bGowZzlrR3BGdmlDWTJNZUJqQy9zT0Q0NWMzWlBQMUJsUWliWmxwaXBxWlM3SG1WQWdFSkE4PQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2MDkzNzQ5CWZpbGU6Y2hhbnhpXzAuNC4xX3g2NC5hcHAudGFyLmd6CjNtcHJCRDBwQTQ1elN1WmsrMERXNVdPUEZmN3lGL1lheGJqd1NwaFN0MGg1U29uRjU4OEhiRlh5UUxiSWZoUDF2S1RhU0JwaVdoeDdlOUpmWm9JL0JnPT0K",
-      "url": "https://gitee.com/doo8w/mychan/releases/download/v0.4.1/chanxi_0.4.1_x64.app.tar.gz"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRNG5vQThyam5LblN4c1o5cDQvSE8rbm5HbkkxaTZ5ajdwU0Rsa1VJeHJwdXhVbUV4elZSeE1kTDA2Um5VSXpIWlVUT1h5RDY1TFVBS1FHbEpWRzhnL0VZRHIwOEhaUHdvPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2NzAwMTA5CWZpbGU6Y2hhbnhpXzAuNC4yX3g2NC5hcHAudGFyLmd6ClBuVDFId3dld3JCeWpYVi9VMWd4NDVHMnV0QmthcDhnTVIxb3RpOVVHN2RIcVFnVGRZSk9BQUdlY1hmN05Sa2NiVndQd1RzNGwzYlREc2xNY0k0WkN3PT0K",
+      "url": "https://gitee.com/doo8w/mychan/releases/download/v0.4.2/chanxi_0.4.2_x64.app.tar.gz"
     },
     "linux-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRNG5vQThyam5LbmVVUW1WMUZOcS95VXVHdjZXTW05UEd3eFBsUWRHMHEyY2VvQlZ0a1FmMlZmSEkxakxwL0gzWGtHVzlMamdwUi9JNTBjZGEwNGZnWm1KZXprSmVweFFjPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2MDkzNDg3CWZpbGU6Y2hhbnhpXzAuNC4xX2FtZDY0LkFwcEltYWdlCmdEQWdqS0dqRUhYSGYvU00wRkZ2WVhKbmwwUnFWQjdvVEpnUncycGJEUDhoYzNyTTZlUDZPc1VTY1NNdEQwRitaWU9LSjdJczh5QU5OdXRIVVBwSkNBPT0K",
-      "url": "https://gitee.com/doo8w/mychan/releases/download/v0.4.1/chanxi_0.4.1_amd64.AppImage"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRNG5vQThyam5LblloN0kzdDAyTVBMWFVGLzlFcmhqeXFFM2JRdjFJQ1hRc1Jocm1ueWF5VEQ2N21SOTBQYW1TekxLNU1JR1BYa2s1R3kvdTdyNTloTTkya1BLTzlDWmdBPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2Njk5NjU0CWZpbGU6Y2hhbnhpXzAuNC4yX2FtZDY0LkFwcEltYWdlCnVHTko1SVNnUlM2bjMxa1lSMjNyRzA2YjR3SURiSkIxNFd0dk5JdzdwY2pTSlRMYnFRL3BnWjFHUm14Mjh5V0JRb2RBWGMzWitCWDVCR1Y2TlR3ZER3PT0K",
+      "url": "https://gitee.com/doo8w/mychan/releases/download/v0.4.2/chanxi_0.4.2_amd64.AppImage"
     },
     "linux-x86_64-appimage": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRNG5vQThyam5LbmVVUW1WMUZOcS95VXVHdjZXTW05UEd3eFBsUWRHMHEyY2VvQlZ0a1FmMlZmSEkxakxwL0gzWGtHVzlMamdwUi9JNTBjZGEwNGZnWm1KZXprSmVweFFjPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2MDkzNDg3CWZpbGU6Y2hhbnhpXzAuNC4xX2FtZDY0LkFwcEltYWdlCmdEQWdqS0dqRUhYSGYvU00wRkZ2WVhKbmwwUnFWQjdvVEpnUncycGJEUDhoYzNyTTZlUDZPc1VTY1NNdEQwRitaWU9LSjdJczh5QU5OdXRIVVBwSkNBPT0K",
-      "url": "https://gitee.com/doo8w/mychan/releases/download/v0.4.1/chanxi_0.4.1_amd64.AppImage"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRNG5vQThyam5LblloN0kzdDAyTVBMWFVGLzlFcmhqeXFFM2JRdjFJQ1hRc1Jocm1ueWF5VEQ2N21SOTBQYW1TekxLNU1JR1BYa2s1R3kvdTdyNTloTTkya1BLTzlDWmdBPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2Njk5NjU0CWZpbGU6Y2hhbnhpXzAuNC4yX2FtZDY0LkFwcEltYWdlCnVHTko1SVNnUlM2bjMxa1lSMjNyRzA2YjR3SURiSkIxNFd0dk5JdzdwY2pTSlRMYnFRL3BnWjFHUm14Mjh5V0JRb2RBWGMzWitCWDVCR1Y2TlR3ZER3PT0K",
+      "url": "https://gitee.com/doo8w/mychan/releases/download/v0.4.2/chanxi_0.4.2_amd64.AppImage"
     },
     "linux-x86_64-deb": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRNG5vQThyam5LblNBdlhPRFdtdEY5UlA1Y2FjTUVKVkdtMGQ1ZktyTkJUczJsdmpQdFdFWkpPNndpT2NqaUJaa2h0OGxpdWFORnQxUERKQXdya0NYMk1QQ1lWNExjcVFRPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2MDkzNDg4CWZpbGU6Y2hhbnhpXzAuNC4xX2FtZDY0LmRlYgp4RWc4K2RzVjNjRHNDZFlxbk5xQzVXSjNycFlxNjZpbnVzSXUrSWw4NG1WZFRsTHNjdnRsVTlSQUlyNmIxZmRUL3dhbEs5bFpJV09EbURMTmZNcEZCQT09Cg==",
-      "url": "https://gitee.com/doo8w/mychan/releases/download/v0.4.1/chanxi_0.4.1_amd64.deb"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRNG5vQThyam5LblRuVEJJYWtQSzB6TXlkUnFmSGhkdzM4Z05LMVBFalRJZmhqY1B1YUFUdXRsY2htbjAzMW02eHh1RTF2ZHpvc2pFbFJ0eGxnT3FqaVFoZ3FValdvTmdFPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2Njk5NjU0CWZpbGU6Y2hhbnhpXzAuNC4yX2FtZDY0LmRlYgpOZWRNcGl3Q1VjN2x2VDI3OTY3VnZ3QUZPSGE0dmxCMkdmNk9aajlqUVFxNVV0S2hWbTlMdHN5Z1dNcTdoV25MY3I1TnVocExmaUVaRUhkdjQxR1RDUT09Cg==",
+      "url": "https://gitee.com/doo8w/mychan/releases/download/v0.4.2/chanxi_0.4.2_amd64.deb"
     },
     "windows-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRNG5vQThyam5LblRPTHFjYmYvZ2M5end2QmNYUlE5eGR0cm9UQ1ZQU0k1ZlZoZFdMZjBSeGJ1V3NuMFFCcWlEaGlxdnQvakFBUG96SDFjclNvcGtuN0pZZEtMdW93bnc4PQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2MDkzNzQ5CWZpbGU6Y2hhbnhpXzAuNC4xX3g2NC1zZXR1cC5leGUKSExvclQwb2V2MkphTTBwZ0xoSnFieDVnaEFLa0lIQ281WVJ2cS8wNitrODQvdWtwODE5MlB1eVA0YTkzV0QyVlVGNnNBbVpxUGFYOVVJWk5MK3BjRHc9PQo=",
-      "url": "https://gitee.com/doo8w/mychan/releases/download/v0.4.1/chanxi_0.4.1_x64-setup.exe"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRNG5vQThyam5LblJJT3dHWjNwQXk2UEdSY3JrOExYbnBUdjRhNDVpU2NhbEsrOWF5M3ZDNmhVajYrNExIaENnQlNEa2grVGNuakx1UFllU1ArZEM0UGw5ZGpOMXB2bUFRPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2NzAwMTEwCWZpbGU6Y2hhbnhpXzAuNC4yX3g2NC1zZXR1cC5leGUKQk43Tk9pNEp5dTRJL1g5UTcvcHVUR0FaOHlwS1RybVdJdGo1WVZpb3dLbmRLVVFIUmtzSVZ5cGd3OG93R3REelNJTnRWVUFOT0w1V0tnTE9tdHhIQnc9PQo=",
+      "url": "https://gitee.com/doo8w/mychan/releases/download/v0.4.2/chanxi_0.4.2_x64-setup.exe"
     },
     "windows-x86_64-nsis": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRNG5vQThyam5LblRPTHFjYmYvZ2M5end2QmNYUlE5eGR0cm9UQ1ZQU0k1ZlZoZFdMZjBSeGJ1V3NuMFFCcWlEaGlxdnQvakFBUG96SDFjclNvcGtuN0pZZEtMdW93bnc4PQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2MDkzNzQ5CWZpbGU6Y2hhbnhpXzAuNC4xX3g2NC1zZXR1cC5leGUKSExvclQwb2V2MkphTTBwZ0xoSnFieDVnaEFLa0lIQ281WVJ2cS8wNitrODQvdWtwODE5MlB1eVA0YTkzV0QyVlVGNnNBbVpxUGFYOVVJWk5MK3BjRHc9PQo=",
-      "url": "https://gitee.com/doo8w/mychan/releases/download/v0.4.1/chanxi_0.4.1_x64-setup.exe"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRNG5vQThyam5LblJJT3dHWjNwQXk2UEdSY3JrOExYbnBUdjRhNDVpU2NhbEsrOWF5M3ZDNmhVajYrNExIaENnQlNEa2grVGNuakx1UFllU1ArZEM0UGw5ZGpOMXB2bUFRPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2NzAwMTEwCWZpbGU6Y2hhbnhpXzAuNC4yX3g2NC1zZXR1cC5leGUKQk43Tk9pNEp5dTRJL1g5UTcvcHVUR0FaOHlwS1RybVdJdGo1WVZpb3dLbmRLVVFIUmtzSVZ5cGd3OG93R3REelNJTnRWVUFOT0w1V0tnTE9tdHhIQnc9PQo=",
+      "url": "https://gitee.com/doo8w/mychan/releases/download/v0.4.2/chanxi_0.4.2_x64-setup.exe"
     }
   },
   "mandatory": false,
   "installers": {
     "darwin-aarch64": {
-      "name": "chanxi_0.4.1_aarch64.dmg",
-      "url": "https://gitee.com/doo8w/mychan/releases/download/v0.4.1/chanxi_0.4.1_aarch64.dmg",
+      "name": "chanxi_0.4.2_aarch64.dmg",
+      "url": "https://gitee.com/doo8w/mychan/releases/download/v0.4.2/chanxi_0.4.2_aarch64.dmg",
       "mirrors": [
-        "https://github.com/traddo/mychan/releases/download/v0.4.1/chanxi_0.4.1_aarch64.dmg"
+        "https://github.com/traddo/mychan/releases/download/v0.4.2/chanxi_0.4.2_aarch64.dmg"
       ],
-      "size": 9936877,
-      "sha256": "c76c18c25e51c7c682dd1466dd566c806c0bfd67f899d8b8188063f2ae5ad139"
+      "size": 10001967,
+      "sha256": "024e688df7010d8f8d7226ed0f07b1a2e14573d9dd57a7562277d5527e655b2c"
     },
     "darwin-x86_64": {
-      "name": "chanxi_0.4.1_x64.dmg",
-      "url": "https://gitee.com/doo8w/mychan/releases/download/v0.4.1/chanxi_0.4.1_x64.dmg",
+      "name": "chanxi_0.4.2_x64.dmg",
+      "url": "https://gitee.com/doo8w/mychan/releases/download/v0.4.2/chanxi_0.4.2_x64.dmg",
       "mirrors": [
-        "https://github.com/traddo/mychan/releases/download/v0.4.1/chanxi_0.4.1_x64.dmg"
+        "https://github.com/traddo/mychan/releases/download/v0.4.2/chanxi_0.4.2_x64.dmg"
       ],
-      "size": 10599574,
-      "sha256": "d4c6cef6c57740d468996b2f2585cc3a95eab3b50a5a7b1cbf9b5bf3223a12b4"
+      "size": 10685459,
+      "sha256": "3a241988c07090cf23d6f7a5c87f6f95f112163792b81962eb62f41c091f7dbc"
     },
     "linux-x86_64-appimage": {
-      "name": "chanxi_0.4.1_amd64.AppImage",
-      "url": "https://gitee.com/doo8w/mychan/releases/download/v0.4.1/chanxi_0.4.1_amd64.AppImage",
+      "name": "chanxi_0.4.2_amd64.AppImage",
+      "url": "https://gitee.com/doo8w/mychan/releases/download/v0.4.2/chanxi_0.4.2_amd64.AppImage",
       "mirrors": [
-        "https://github.com/traddo/mychan/releases/download/v0.4.1/chanxi_0.4.1_amd64.AppImage"
+        "https://github.com/traddo/mychan/releases/download/v0.4.2/chanxi_0.4.2_amd64.AppImage"
       ],
-      "size": 87304696,
-      "sha256": "dc03a2b3f98e35df82fdc23beb315c2332b40025ed659098fb38171eee295082"
+      "size": 87386616,
+      "sha256": "c70856977650e243c94780a695de70a1243ff1739c9f339b7059413f68c4f383"
     },
     "linux-x86_64-deb": {
-      "name": "chanxi_0.4.1_amd64.deb",
-      "url": "https://gitee.com/doo8w/mychan/releases/download/v0.4.1/chanxi_0.4.1_amd64.deb",
+      "name": "chanxi_0.4.2_amd64.deb",
+      "url": "https://gitee.com/doo8w/mychan/releases/download/v0.4.2/chanxi_0.4.2_amd64.deb",
       "mirrors": [
-        "https://github.com/traddo/mychan/releases/download/v0.4.1/chanxi_0.4.1_amd64.deb"
+        "https://github.com/traddo/mychan/releases/download/v0.4.2/chanxi_0.4.2_amd64.deb"
       ],
-      "size": 8618234,
-      "sha256": "5dadf72d0d7378f9cd6e7fddf5383dc5647f8e8e9dfb9b7212e6609725fe8d27"
+      "size": 8689426,
+      "sha256": "4d7a1df3e3bfc6b0f2438f7bb4c69c3412ce7c10f626cdce6538df32c79efc8d"
     },
     "windows-x86_64": {
-      "name": "chanxi_0.4.1_x64-setup.exe",
-      "url": "https://gitee.com/doo8w/mychan/releases/download/v0.4.1/chanxi_0.4.1_x64-setup.exe",
+      "name": "chanxi_0.4.2_x64-setup.exe",
+      "url": "https://gitee.com/doo8w/mychan/releases/download/v0.4.2/chanxi_0.4.2_x64-setup.exe",
       "mirrors": [
-        "https://github.com/traddo/mychan/releases/download/v0.4.1/chanxi_0.4.1_x64-setup.exe"
+        "https://github.com/traddo/mychan/releases/download/v0.4.2/chanxi_0.4.2_x64-setup.exe"
       ],
-      "size": 6754154,
-      "sha256": "becfdb2bf3775275f3bd1fa3df5edab0c90da11364078731d83c59758d82a1ee"
+      "size": 6803417,
+      "sha256": "fd3b040a084b71b688bc14497315e23470d4ca8270dbcc60677cf0be1bfcebe6"
     }
   }
 }
