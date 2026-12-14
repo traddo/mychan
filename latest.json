@@ -1,265 +1,57 @@
 {
-  "version": "0.4.3",
-  "notes": "动态、意见箱可带图片和链接、快捷键总表、副图各用各的纵坐标、十字光标读数看得清",
-  "pub_date": "2026-12-14T18:34:00+08:00",
+  "version": "0.4.4",
+  "notes": "K 线宽度记住了、托盘时弹系统通知、抓取图表不再过小、快捷键总表修正",
+  "pub_date": "2026-12-14T20:47:46Z",
   "platforms": {
-    "darwin-aarch64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRNG5vQThyam5LbmFWQmdhWlFKYklybHZxLzlEb0taTitmWDhxZ1FPaExwMTBmOFNlOUtlS0pqbHNNMTA3czY5ZTBGSUcwL3ZLRSs5NXZHYjRCbTFUREx5bTFJZ2svRlFjPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3MjQwNzQyCWZpbGU6Y2hhbnhpXzAuNC4zX2FhcmNoNjQuYXBwLnRhci5negplUy84TEh3b0ZJN1YzVVE3M1RnNlMyNjdxeDRGbk5nU2VwODJyT2xpNDFjRkV4MGNJZTBlZGp2czhnYncyNkE1MTVTeHFJOEdpZHRKYUVpQ0N5bTFEZz09Cg==",
-      "url": "https://gitee.com/doo8w/mychan/releases/download/v0.4.3/chanxi_0.4.3_aarch64.app.tar.gz"
-    },
-    "darwin-aarch64-app": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRNG5vQThyam5LbmFWQmdhWlFKYklybHZxLzlEb0taTitmWDhxZ1FPaExwMTBmOFNlOUtlS0pqbHNNMTA3czY5ZTBGSUcwL3ZLRSs5NXZHYjRCbTFUREx5bTFJZ2svRlFjPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3MjQwNzQyCWZpbGU6Y2hhbnhpXzAuNC4zX2FhcmNoNjQuYXBwLnRhci5negplUy84TEh3b0ZJN1YzVVE3M1RnNlMyNjdxeDRGbk5nU2VwODJyT2xpNDFjRkV4MGNJZTBlZGp2czhnYncyNkE1MTVTeHFJOEdpZHRKYUVpQ0N5bTFEZz09Cg==",
-      "url": "https://gitee.com/doo8w/mychan/releases/download/v0.4.3/chanxi_0.4.3_aarch64.app.tar.gz"
-    },
-    "darwin-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRNG5vQThyam5LbmN6T3oya3ZxeTdSREtjS0Y1Yi90RkZENmdFN0xtVnA2TlNnUFYwK3Z4R3J3WW5ncTdGRDI4cEpyZTlWZGJhRXBTTDNoRE5LWURFbVpSOW1RTWEvZ3dFPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3MjQwNzQzCWZpbGU6Y2hhbnhpXzAuNC4zX3g2NC5hcHAudGFyLmd6CnFjdm1uMERYQkxPaHRhRE10ZW9kRFVtR2dPNi90RzVFTkZGb3FTeTFjZWhtSFRyOWcrZ1hLVXJLSUxva09hK1hwdExNRGtxWWJWNTUwaU5lY0ZoMENBPT0K",
-      "url": "https://gitee.com/doo8w/mychan/releases/download/v0.4.3/chanxi_0.4.3_x64.app.tar.gz"
-    },
-    "darwin-x86_64-app": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRNG5vQThyam5LbmN6T3oya3ZxeTdSREtjS0Y1Yi90RkZENmdFN0xtVnA2TlNnUFYwK3Z4R3J3WW5ncTdGRDI4cEpyZTlWZGJhRXBTTDNoRE5LWURFbVpSOW1RTWEvZ3dFPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3MjQwNzQzCWZpbGU6Y2hhbnhpXzAuNC4zX3g2NC5hcHAudGFyLmd6CnFjdm1uMERYQkxPaHRhRE10ZW9kRFVtR2dPNi90RzVFTkZGb3FTeTFjZWhtSFRyOWcrZ1hLVXJLSUxva09hK1hwdExNRGtxWWJWNTUwaU5lY0ZoMENBPT0K",
-      "url": "https://gitee.com/doo8w/mychan/releases/download/v0.4.3/chanxi_0.4.3_x64.app.tar.gz"
-    },
     "linux-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRNG5vQThyam5LblpCdE82cTRCcFVJdEUzcHBLbzhmS21LVFVtbVVlN1hxdWdNKzNxYmo1L0VsNmhscG54MEYyOVcrcXZvZEtsT082KzBQVUZPK2tualdyVUZSQ0E5cXdvPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3MjM4ODE1CWZpbGU6Y2hhbnhpXzAuNC4zX2FtZDY0LkFwcEltYWdlCjEyUFZ0VXFtUGpEWDdnaXN3dVdjeVNOZ09RZjNLY1h6cG5EN3ZaODEwa3VQdGNFVEduanNDUjk0Q1JXaGFlbFZieDh3eiszdTM2NjcvanB2ZWlINEFRPT0K",
-      "url": "https://gitee.com/doo8w/mychan/releases/download/v0.4.3/chanxi_0.4.3_amd64.AppImage"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRNG5vQThyam5LblFXcGpvVmEwbXVpSHNWS1A2SzRvVzJTVG9mRVRpU0VmTDBDQUthZ1lqcWI3NGo1enF1RkU4UzNrUmUwc3JBVGNERDBJZ25neU1EaXBveHZJbitmSkE0PQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3Mjc5NjU2CWZpbGU6Y2hhbnhpXzAuNC40X2FtZDY0LkFwcEltYWdlCjQ2QmViSkNNcWlHSzlpU2x1bTdEV0pFcUNJZEFSSkVDYWR4S3NsekNZOHFpSFZNaXlrdWxLTEgwTEJpb3FQZEtZalBvZGJuZWpGclB2ZEpRamJOeUN3PT0K",
+      "url": "https://gitee.com/doo8w/mychan/releases/download/v0.4.4/chanxi_0.4.4_amd64.AppImage"
     },
     "linux-x86_64-appimage": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRNG5vQThyam5LblpCdE82cTRCcFVJdEUzcHBLbzhmS21LVFVtbVVlN1hxdWdNKzNxYmo1L0VsNmhscG54MEYyOVcrcXZvZEtsT082KzBQVUZPK2tualdyVUZSQ0E5cXdvPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3MjM4ODE1CWZpbGU6Y2hhbnhpXzAuNC4zX2FtZDY0LkFwcEltYWdlCjEyUFZ0VXFtUGpEWDdnaXN3dVdjeVNOZ09RZjNLY1h6cG5EN3ZaODEwa3VQdGNFVEduanNDUjk0Q1JXaGFlbFZieDh3eiszdTM2NjcvanB2ZWlINEFRPT0K",
-      "url": "https://gitee.com/doo8w/mychan/releases/download/v0.4.3/chanxi_0.4.3_amd64.AppImage"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRNG5vQThyam5LblFXcGpvVmEwbXVpSHNWS1A2SzRvVzJTVG9mRVRpU0VmTDBDQUthZ1lqcWI3NGo1enF1RkU4UzNrUmUwc3JBVGNERDBJZ25neU1EaXBveHZJbitmSkE0PQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3Mjc5NjU2CWZpbGU6Y2hhbnhpXzAuNC40X2FtZDY0LkFwcEltYWdlCjQ2QmViSkNNcWlHSzlpU2x1bTdEV0pFcUNJZEFSSkVDYWR4S3NsekNZOHFpSFZNaXlrdWxLTEgwTEJpb3FQZEtZalBvZGJuZWpGclB2ZEpRamJOeUN3PT0K",
+      "url": "https://gitee.com/doo8w/mychan/releases/download/v0.4.4/chanxi_0.4.4_amd64.AppImage"
     },
     "linux-x86_64-deb": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRNG5vQThyam5LblNCK1ZzTjljYks1b2VaZE4xTWR1RTg4QmZ6MFRlMW04aWFFc0YzakM1cXNHRU04SlNaTmNxUEM1aFMya2tmVXRDNTltc05aM29LNWxrNG81MzBUZWdvPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3MjM4ODE1CWZpbGU6Y2hhbnhpXzAuNC4zX2FtZDY0LmRlYgpqZmxFbDFNdTRxTXBnL2FQT0ZiVUl3YmdtR1hBeEwyR05VVjlEZFFZUHJ2d09GS0Z1UUJ6bVJhaWZkamhMT2R3UENZSzNybUsybStnOU9nci9uZGtEUT09Cg==",
-      "url": "https://gitee.com/doo8w/mychan/releases/download/v0.4.3/chanxi_0.4.3_amd64.deb"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRNG5vQThyam5LblVEN09ESlhZeGdRb0NzUHVCWjF0K25FQWtsNW0rN3NrQ0xxcDduREhKRy9ncjV4eFNXUURDWUhOV2FwQVl4OXB3dWx6UWd5SE04d0dESDNueG9MckFJPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3Mjc5NjU2CWZpbGU6Y2hhbnhpXzAuNC40X2FtZDY0LmRlYgpzQ3RYeWp3S3B6M243S3FuRVNuNkVjbndTVzhicTQ3WWZ5NXpNY3dnUzNoVUNwMEpxU0wrOG54RE1TdVRqd0V4dGdmZzVvVE1WcFpPZlRmaGVscXhBUT09Cg==",
+      "url": "https://gitee.com/doo8w/mychan/releases/download/v0.4.4/chanxi_0.4.4_amd64.deb"
     },
     "windows-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRNG5vQThyam5Lblk2TGl2TGZPME4rMG5KS3NvZkdtQzczR3p2WDVyWTBJUFF5dkdCVGNSTjRlTzlvV3J3MmNjdW1JZlBsekxhMDJOQ2h4YVpmYmdjZXlBekY2RGpuamdNPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3MjQwNzQ3CWZpbGU6Y2hhbnhpXzAuNC4zX3g2NC1zZXR1cC5leGUKbmF0ZnVSOE1mSzdJVG9sRDdENUcrNlVvREtUL1FaZXZyNE4zT3dsOUtnRHp4bVBVUHAyMVZnU1pJS1VWLzNDbFVvRzF0b0lBS0Q5OE1vL2RrbEtkRGc9PQo=",
-      "url": "https://gitee.com/doo8w/mychan/releases/download/v0.4.3/chanxi_0.4.3_x64-setup.exe"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRNG5vQThyam5LblRNWW5PeWJYTUZwUUt4QVlzMjI0Y0QrbXd6YWNneGhQR2RvazQ3WXplVTBRY0NGSzF4d0VJSzlQRkw1N0o3OUI0RG5Pcy9IVG16VjNkWWtRTWdEOHdFPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3MjgxMjE2CWZpbGU6Y2hhbnhpXzAuNC40X3g2NC1zZXR1cC5leGUKbUIzMTI0YnVBdDJ5Tko4QzdqU29kOEwwYVlnK1Y0bytGR0w4ZnhZNmJ5dDBmRnRIK3VFenlTVmE0MHRYcjF2WGRvSG5aOFp0TGtHWXZ4dEVLSlh2QUE9PQo=",
+      "url": "https://gitee.com/doo8w/mychan/releases/download/v0.4.4/chanxi_0.4.4_x64-setup.exe"
     },
     "windows-x86_64-nsis": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRNG5vQThyam5Lblk2TGl2TGZPME4rMG5KS3NvZkdtQzczR3p2WDVyWTBJUFF5dkdCVGNSTjRlTzlvV3J3MmNjdW1JZlBsekxhMDJOQ2h4YVpmYmdjZXlBekY2RGpuamdNPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3MjQwNzQ3CWZpbGU6Y2hhbnhpXzAuNC4zX3g2NC1zZXR1cC5leGUKbmF0ZnVSOE1mSzdJVG9sRDdENUcrNlVvREtUL1FaZXZyNE4zT3dsOUtnRHp4bVBVUHAyMVZnU1pJS1VWLzNDbFVvRzF0b0lBS0Q5OE1vL2RrbEtkRGc9PQo=",
-      "url": "https://gitee.com/doo8w/mychan/releases/download/v0.4.3/chanxi_0.4.3_x64-setup.exe"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRNG5vQThyam5LblRNWW5PeWJYTUZwUUt4QVlzMjI0Y0QrbXd6YWNneGhQR2RvazQ3WXplVTBRY0NGSzF4d0VJSzlQRkw1N0o3OUI0RG5Pcy9IVG16VjNkWWtRTWdEOHdFPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3MjgxMjE2CWZpbGU6Y2hhbnhpXzAuNC40X3g2NC1zZXR1cC5leGUKbUIzMTI0YnVBdDJ5Tko4QzdqU29kOEwwYVlnK1Y0bytGR0w4ZnhZNmJ5dDBmRnRIK3VFenlTVmE0MHRYcjF2WGRvSG5aOFp0TGtHWXZ4dEVLSlh2QUE9PQo=",
+      "url": "https://gitee.com/doo8w/mychan/releases/download/v0.4.4/chanxi_0.4.4_x64-setup.exe"
     }
   },
   "mandatory": false,
-  "plugins": {
-    "chan-core-bridge": {
-      "kind": "frontend",
-      "version": "0.2.5",
-      "apiVersion": "1",
-      "url": [
-        "https://gitee.com/doo8w/mychan/releases/download/v0.4.3/chan-core-bridge_0.2.5.zip",
-        "https://github.com/traddo/mychan/releases/download/v0.4.3/chan-core-bridge_0.2.5.zip"
-      ],
-      "sha256": "3503ea5692615047a5ab8a616e97082e7941a4fdb3895bee859eda3f6fb6cdfb",
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRNG5vQThyam5LbmU3ODlhNSs4TTdycEV1cmlVWmVTckQxQW9wOHRZNnFzSGhPQW9ZelA5ZndRdDM2VkJvTE5xYU5JbCtVNFo3djZ4MmVKV3dQRDc2Q2cvOXJwS1VKR3dRPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3MjQwNzQ0CWZpbGU6Y2hhbi1jb3JlLWJyaWRnZV8wLjIuNS56aXAKQ2dkRDBpM3ZHSmNaOUxzWEl5eTVLTkE4OG9mUHZiY3FOTDhKL1RqNVVWVEUwcm1Xd2I1S3hmVFA1NE14UnI1ODF5K0I5ME5DcUwyYXpwanhtbVZXQUE9PQo="
-    },
-    "chan-core": {
-      "kind": "native",
-      "version": "0.52.0",
-      "platforms": {
-        "darwin-aarch64": {
-          "url": [
-            "https://gitee.com/doo8w/mychan/releases/download/v0.4.3/chan-core_0.52.0_darwin-aarch64.zip",
-            "https://github.com/traddo/mychan/releases/download/v0.4.3/chan-core_0.52.0_darwin-aarch64.zip"
-          ],
-          "sha256": "8dc1295a4aafc1ad3df5dd4028c8a1312cbfac474f4d5586ba871c85b522a5e9",
-          "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRNG5vQThyam5LblNVNm5udTlZTmxhWFBMV0s4VFd5c1lmdmdOVnBDZVBFWHJNMVVtdnB4dS9BQVE2Rm9HcUpja3NBaUkxOG9RdDFuY0tUQ3F2N0NjWE9KYWVqelorWlFJPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3MjQwNzQzCWZpbGU6Y2hhbi1jb3JlXzAuNTIuMF9kYXJ3aW4tYWFyY2g2NC56aXAKaGx5RSsrRktmRnF6Z1ZraVF5TWlVTzMrUEREdlA3UEdTMXhIUEIraGQyWVZwTmFyN2ZFbGR2eGVJRThYZ0F1aUlQNjl1NEZtUzc4VEt1VG4zOC94Q1E9PQo="
-        },
-        "darwin-x86_64": {
-          "url": [
-            "https://gitee.com/doo8w/mychan/releases/download/v0.4.3/chan-core_0.52.0_darwin-x86_64.zip",
-            "https://github.com/traddo/mychan/releases/download/v0.4.3/chan-core_0.52.0_darwin-x86_64.zip"
-          ],
-          "sha256": "6acf01b810795cd50f3ffb49b813915b5a2a10afb4c8f7e5233e3b73537f047b",
-          "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRNG5vQThyam5LbldxcklTYjRabEYyTDhCa2xtOFNoTi9iV2trL29Oa0xIY0w5Y3Q4T25KVFlFOFI3dzVSaXpXaEtNR2J4WHVlWjRka3hkTDZ1bUt1ZWgwbVZNNEhLendNPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3MjQwNzQ0CWZpbGU6Y2hhbi1jb3JlXzAuNTIuMF9kYXJ3aW4teDg2XzY0LnppcAorNUNqcjkzdkQ3WGs4VElzT2NDZFJZWTk2TlJCNXFZakg1a1JGTFErLzUvSTdrTDErYkxma1RsSFRJQld3aWhxUFZZTEpITG55QlVNQ3Q4M0QzeklBQT09Cg=="
-        },
-        "linux-x86_64": {
-          "url": [
-            "https://gitee.com/doo8w/mychan/releases/download/v0.4.3/chan-core_0.52.0_linux-x86_64.zip",
-            "https://github.com/traddo/mychan/releases/download/v0.4.3/chan-core_0.52.0_linux-x86_64.zip"
-          ],
-          "sha256": "8b64da719c1f2e882531854f45283a61b0ce38f4d4963ca2e28fe6a21cfba081",
-          "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRNG5vQThyam5LblJIMnJON2N0T1hVU0hBc1lIUU85cjlsSlgwVXVvNkVQSFc1QU1GU1JFMXoxY1FvOXp5ZW5iU21QSEdMQVhPVDl0c1YrNGdxOUsrOHJSZ3hBU1VldmdNPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3MjQwNzQ0CWZpbGU6Y2hhbi1jb3JlXzAuNTIuMF9saW51eC14ODZfNjQuemlwCjljQ0xTQTZiR2FBNEpsT3FhZVh2WVhpd2ZQQWF2c0xWSVRVdWFUNzNBNjdldWpOZnFpN01IeDBoemRzbmhzR21NakVnQ0liQlIyRjArMUxFNlZiU0NBPT0K"
-        },
-        "windows-x86_64": {
-          "url": [
-            "https://gitee.com/doo8w/mychan/releases/download/v0.4.3/chan-core_0.52.0_windows-x86_64.zip",
-            "https://github.com/traddo/mychan/releases/download/v0.4.3/chan-core_0.52.0_windows-x86_64.zip"
-          ],
-          "sha256": "2f8a9a74a37515439450030e581ef5789fb3e2c30868f41ac1fd8ea1ee9c6f88",
-          "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRNG5vQThyam5LbmR3VERLZFAvcVVlRVJVTDBDbTdFN0hwRUJVN2xET21JT2tyMjI4bndxS3RpMDIxZWw1d2dtbGprbUNubDhESXZjSFhCemY3YXczeFFmQjg1SFYyT3djPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3MjQwNzQ0CWZpbGU6Y2hhbi1jb3JlXzAuNTIuMF93aW5kb3dzLXg4Nl82NC56aXAKUkFIT1g5UkNOb2NYU3c2dHd1NlNKNWxtVy9UNWtubnlBK1hxNXA3bjI3RlFHNmVoNHJacXE5ZkV3cnVuVHVmY2V0RXVjdDdJRVNZazRyd1lBVHhWREE9PQo="
-        }
-      },
-      "apiVersion": "1",
-      "commit": "529e938"
-    },
-    "charts-runtime": {
-      "kind": "frontend",
-      "version": "0.2.19",
-      "apiVersion": "1",
-      "url": [
-        "https://gitee.com/doo8w/mychan/releases/download/v0.4.3/charts-runtime_0.2.19.zip",
-        "https://github.com/traddo/mychan/releases/download/v0.4.3/charts-runtime_0.2.19.zip"
-      ],
-      "sha256": "02cb29839cb3b08d3ed23bb8f72985034f3ff19b5550fb1d085840414848635b",
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRNG5vQThyam5LblV3cXpTTFBvbFh4Rm9rYndKNUxMSUFDcktKbzhxK3N6OEVmWGtGbGdKUkFOZE5RMXFyQUg2RnhFK2FRcHVnL3pGdVh3ZDU4WUZOY3BJOHVNd0hUNkFJPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3MjQwNzQ1CWZpbGU6Y2hhcnRzLXJ1bnRpbWVfMC4yLjE5LnppcAoxWlJjUGZHbkhKa0NOaFNnaDV0aitHVE9zVEhHcUQ2MU9TSnQ1ZnJkbk9BTWdHVzY4UWlickNBNUk0Zk1KRm1lL0JEUEtBREpqcUhQV1E0NHd3TjNDQT09Cg=="
-    },
-    "data-import": {
-      "kind": "frontend",
-      "version": "0.2.11",
-      "apiVersion": "1",
-      "url": [
-        "https://gitee.com/doo8w/mychan/releases/download/v0.4.3/data-import_0.2.11.zip",
-        "https://github.com/traddo/mychan/releases/download/v0.4.3/data-import_0.2.11.zip"
-      ],
-      "sha256": "1842c810631dd1018f1aa7769e8e771b26af17b8e6b633969942494ef17a5710",
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRNG5vQThyam5LbmN6Z01VU2R5dGZ5Zko2RzM3LzR6emE1bWg1dTRaMHRFZnpvNTNRVzZnK1NSZkVYNlZMZFNCZVFmd2FPeERNQ1BCeXBwTncwWng2OW50d1QvTnNqSkFVPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3MjQwNzQ1CWZpbGU6ZGF0YS1pbXBvcnRfMC4yLjExLnppcApaR1N3dElHZWJSMEtHdGU0K1RiWSs3VnFsbjhmRWVpYXBKdlV5WWZyVHVmUkxNcmVBYkZ2SDRlZEEyeWl4YmR1ZlIyY0VxcUZ1WW1uV2t1OW96Rm9EUT09Cg=="
-    },
-    "export": {
-      "kind": "frontend",
-      "version": "0.3.9",
-      "apiVersion": "1",
-      "url": [
-        "https://gitee.com/doo8w/mychan/releases/download/v0.4.3/export_0.3.9.zip",
-        "https://github.com/traddo/mychan/releases/download/v0.4.3/export_0.3.9.zip"
-      ],
-      "sha256": "7dfdfe6e1c41c87879ffd0b22e7e8ed7218af4abb9fdd2c8675723807bc57dae",
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRNG5vQThyam5Lblkzb09tOTM4a3NkUk85c2hWNUZyWVFyc0dVbEIrRUJaSm8yYmMxTkx1MjZvd2JqZmpudTNOYXdRZ0Jna2VPUU41OEY0WUgxeUVLRkpmVjdQcHhuNUFVPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3MjQwNzQ1CWZpbGU6ZXhwb3J0XzAuMy45LnppcAp5dlNGNGU2ZFlScnRjVlZyRFN5SGxCdS9HdGMxV05TNGFrdU1sRzVSb3ZuNmtRWHdBWktZR3JiK21LMENiRDF0ZkVUcGxWQWlvSit2dnFlbGRVcTNEQT09Cg=="
-    },
-    "notes": {
-      "kind": "frontend",
-      "version": "0.2.8",
-      "apiVersion": "1",
-      "url": [
-        "https://gitee.com/doo8w/mychan/releases/download/v0.4.3/notes_0.2.8.zip",
-        "https://github.com/traddo/mychan/releases/download/v0.4.3/notes_0.2.8.zip"
-      ],
-      "sha256": "067d937f715f344e485af96fd6c69284df9e0efd837d3853ed83a6fba6075c78",
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRNG5vQThyam5LbmI0L1E1Y0ZGejR2djVNenFQczlPMDYyYlBBMkc3Y0kzd2FkSEpoa29YaE5LL1Q4VEN5L2lIQ1lYQ3QxekpYTXBxbUhXbHRFRWFaQmQ4RERoNkpFbGdVPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3MjQwNzQ1CWZpbGU6bm90ZXNfMC4yLjguemlwClpad2pYRFVkNkVRUHFzTW1xbE4xMGo3a0VuMjVmd3pxU1lPemd5VUM3cGZRUHoxOXBQUTkvUVM3TWVCVFNJd1hFUE13UnRXb2hCbklqTWNwcDBiY0FnPT0K"
-    },
-    "practice": {
-      "kind": "frontend",
-      "version": "0.3.11",
-      "apiVersion": "1",
-      "url": [
-        "https://gitee.com/doo8w/mychan/releases/download/v0.4.3/practice_0.3.11.zip",
-        "https://github.com/traddo/mychan/releases/download/v0.4.3/practice_0.3.11.zip"
-      ],
-      "sha256": "aabda6f578829e0284c44e0db5fc954f69c3b132771f6821c4103957e97ba9eb",
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRNG5vQThyam5LblVLVHpIL2t4cC81dk4vOGhoREhxNEx3dGhlUjcybFlObGd5SVBKajVmRWVWTnJxaC8zeXR3djJzNGlBV0E4L0dZWkhvMDRxTnNPdFdRUkhUeWlidmdFPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3MjQwNzQ1CWZpbGU6cHJhY3RpY2VfMC4zLjExLnppcApTbXpyZURaeUVNcGI2T2FDTTlYSDFNL04wUlhzNjYyQ0tERlFxZVRVSU9URTBwSllEazA4eGdwTW5uYmVlQWJCWWRVMU1Pd1YxWGpENjFTOEovSzJDQT09Cg=="
-    },
-    "replay-csv": {
-      "kind": "frontend",
-      "version": "0.1.9",
-      "apiVersion": "1",
-      "url": [
-        "https://gitee.com/doo8w/mychan/releases/download/v0.4.3/replay-csv_0.1.9.zip",
-        "https://github.com/traddo/mychan/releases/download/v0.4.3/replay-csv_0.1.9.zip"
-      ],
-      "sha256": "9a1d3b9d00f3a2e59d96ae38a10a4e8d9fc9017786c6f7d394769545928bf941",
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRNG5vQThyam5LblFJcnYya01kcXJqMmRYL1VybzNLV2tRZDN1MkdVZFZUTk9lemdNNjQ4OElwSlhsSjhoL0piU1hBcUZPTTVaU3ZpTEpHVmhVT1VpYlI1blBxSHpMTVFJPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3MjQwNzQ2CWZpbGU6cmVwbGF5LWNzdl8wLjEuOS56aXAKNHM0Nm03TERwVW9PYy9CR0x6SjVvaEt1MHArdGNRWEFCNk5yTWM5QmFmaDZYWmYyNGFoeFByT0JjbEdrMStuS3hWZVpDd1NhODNaWUV2NEtza0dhQlE9PQo="
-    },
-    "replay-mt4": {
-      "kind": "frontend",
-      "version": "0.1.9",
-      "apiVersion": "1",
-      "url": [
-        "https://gitee.com/doo8w/mychan/releases/download/v0.4.3/replay-mt4_0.1.9.zip",
-        "https://github.com/traddo/mychan/releases/download/v0.4.3/replay-mt4_0.1.9.zip"
-      ],
-      "sha256": "363c60baca5881ee94747f37b3ce93b6092224b4c45da0101fd2130238b69b21",
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRNG5vQThyam5LbmVIVmNDck5EZlVjMEpTWURtNnZOSFFvZlhFcXY1aWV3K3NVYWtDMTRHZ3JXQStXWFZRdkZjMjBIc01TdzF6ZlJ3TDVwK2dYT2JNUnZJQVU4SllOcWdBPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3MjQwNzQ2CWZpbGU6cmVwbGF5LW10NF8wLjEuOS56aXAKYlJ6TUFocjE4a1k0ZXB1MW0xS1JJbFZXMXBXQ1p5ZDd5SEk2cEFWWDdLRDNSa0JVWmw0UXhJcEhQaWpWTXU3QUFOMUoxNzFPTms4c2Zlam4vN2lGRFE9PQo="
-    },
-    "replay-tdx": {
-      "kind": "frontend",
-      "version": "0.1.18",
-      "apiVersion": "1",
-      "url": [
-        "https://gitee.com/doo8w/mychan/releases/download/v0.4.3/replay-tdx_0.1.18.zip",
-        "https://github.com/traddo/mychan/releases/download/v0.4.3/replay-tdx_0.1.18.zip"
-      ],
-      "sha256": "3d23b39124cf5db2cde44185901492eb54454bbd9580a88bf5258cd8c400ff02",
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRNG5vQThyam5LblFUYmZsOFFjVyt0dVEwaTRJQ0ZRNUNuelZtdWV3MmlWZWgrSkt3cWVHRWFTdFYxcWZRNjQ3MFFnZGQ4ejJSTDNiYzhyRnNsRG85Z0M2UllyUWlLQlFjPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3MjQwNzQ2CWZpbGU6cmVwbGF5LXRkeF8wLjEuMTguemlwCmUyM1JlMVJVZW5Xd1l0cHJkL1dyelpwcE84cE11UUp6UzNtZTlPSTJ5dVVuMWRKZ1JMMVh2dmdNeFZnd2oxaTVxa2NweG1CUFdVck8wREtsems0aURnPT0K"
-    },
-    "segment-library": {
-      "kind": "frontend",
-      "version": "0.3.19",
-      "apiVersion": "1",
-      "url": [
-        "https://gitee.com/doo8w/mychan/releases/download/v0.4.3/segment-library_0.3.19.zip",
-        "https://github.com/traddo/mychan/releases/download/v0.4.3/segment-library_0.3.19.zip"
-      ],
-      "sha256": "2c4a22b96de7f6d6b542223597f605c563398615eeeb4ac0053cc9618b81d130",
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRNG5vQThyam5LblRrZytyakIyV2FkUG1YUEFvQ0g0dFdpZ1ExME9VazE1RWdWaEhaZXg5QkhCWDlmT21UemNnejJsQTJTdkxRMi9lVEt5dFZIMkNGVmp6UmlQWVNHN0E4PQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3MjQwNzQ2CWZpbGU6c2VnbWVudC1saWJyYXJ5XzAuMy4xOS56aXAKVWFDMExBcVBzc0lkVVM1cVA5OHNHb29WUkxXVS9ramtpQ01nNjJMZFRlcEpQY3VweDhzV0xvaXNFejVBbDNtUU5UYjBtQm0zTmlZdk15N3oyOEhtQUE9PQo="
-    },
-    "stock-pool": {
-      "kind": "frontend",
-      "version": "0.1.8",
-      "apiVersion": "1",
-      "url": [
-        "https://gitee.com/doo8w/mychan/releases/download/v0.4.3/stock-pool_0.1.8.zip",
-        "https://github.com/traddo/mychan/releases/download/v0.4.3/stock-pool_0.1.8.zip"
-      ],
-      "sha256": "7cf31ad4f5cd1653e719676f683beb38e54942c8c4281efda6baa9c1b817577e",
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRNG5vQThyam5LbmRXOVNCbC9IUy9zVlArbWxpNkpuRmdiekZWVTk3K1g0WlNwYWJORmswM1lZampuVTRETmJycFVWbkthbFJvMnlTc2prN2ZqNVJJU3JFYkwvbU01Y1FzPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3MjQwNzQ3CWZpbGU6c3RvY2stcG9vbF8wLjEuOC56aXAKQUVzR0JzSGxMQk01U0VvR3VCSjlveTFCNC84TlFmV0FEVUNFNmF4MFFYQjZYOFE0MUgrekxyUDhuMmpsa0l2L3hBa3pSekRpc1lieE1kdDRvVEg5RFE9PQo="
-    },
-    "today": {
-      "kind": "frontend",
-      "version": "0.1.14",
-      "apiVersion": "1",
-      "url": [
-        "https://gitee.com/doo8w/mychan/releases/download/v0.4.3/today_0.1.14.zip",
-        "https://github.com/traddo/mychan/releases/download/v0.4.3/today_0.1.14.zip"
-      ],
-      "sha256": "0b30d255fd46398a0d7894d7bd461969a6cdd431a0fefd06325512c37110ef4e",
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRNG5vQThyam5LbmVDV3dYeE0rL3J5ZjRuVG5pQlROUjlLNDZOeENmYkpmNE1BRjR1T01NSlF1R0J0Vm1iUkVPZGwrUUdHcHNxTzdmY0p2eXFoYlJZYUVXUCtzQUVJM1FZPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3MjQwNzQ3CWZpbGU6dG9kYXlfMC4xLjE0LnppcApnZlZPMFpLZEl4Z1FOU1FSSm5jM3FuYUR5TjlaRGR5b2dCd3ZENmpNVkUrQ2E5cWNrbzVWZHBtRHE2TlJvcXpmaUpyS0R6NmtodVlBSzRwaTlVa3JBQT09Cg=="
-    }
-  },
   "installers": {
-    "darwin-aarch64": {
-      "name": "chanxi_0.4.3_aarch64.dmg",
-      "url": "https://gitee.com/doo8w/mychan/releases/download/v0.4.3/chanxi_0.4.3_aarch64.dmg",
-      "mirrors": [
-        "https://github.com/traddo/mychan/releases/download/v0.4.3/chanxi_0.4.3_aarch64.dmg"
-      ],
-      "size": 10008679,
-      "sha256": "aad834ac171e86fe3c002bbb6af935593fb573fcd6bf6abf3694328550f6dd8b"
-    },
-    "darwin-x86_64": {
-      "name": "chanxi_0.4.3_x64.dmg",
-      "url": "https://gitee.com/doo8w/mychan/releases/download/v0.4.3/chanxi_0.4.3_x64.dmg",
-      "mirrors": [
-        "https://github.com/traddo/mychan/releases/download/v0.4.3/chanxi_0.4.3_x64.dmg"
-      ],
-      "size": 10705619,
-      "sha256": "2f7d4601464cab40af1670cb348e5c8966120ded31e52f336962222f29af1231"
-    },
     "linux-x86_64-appimage": {
-      "name": "chanxi_0.4.3_amd64.AppImage",
-      "url": "https://gitee.com/doo8w/mychan/releases/download/v0.4.3/chanxi_0.4.3_amd64.AppImage",
+      "name": "chanxi_0.4.4_amd64.AppImage",
+      "url": "https://gitee.com/doo8w/mychan/releases/download/v0.4.4/chanxi_0.4.4_amd64.AppImage",
       "mirrors": [
-        "https://github.com/traddo/mychan/releases/download/v0.4.3/chanxi_0.4.3_amd64.AppImage"
+        "https://github.com/traddo/mychan/releases/download/v0.4.4/chanxi_0.4.4_amd64.AppImage"
       ],
-      "size": 87403000,
-      "sha256": "dd86c40a2b37d40ebb4cf91ad2081f2fffb8c64b574e6059e07c1eccc6e51ffe"
+      "size": 87697912,
+      "sha256": "4ed365aabf9c323cd2f50dc1d881213d7c7b937f98f263a8e87d163774077a3e"
     },
     "linux-x86_64-deb": {
-      "name": "chanxi_0.4.3_amd64.deb",
-      "url": "https://gitee.com/doo8w/mychan/releases/download/v0.4.3/chanxi_0.4.3_amd64.deb",
+      "name": "chanxi_0.4.4_amd64.deb",
+      "url": "https://gitee.com/doo8w/mychan/releases/download/v0.4.4/chanxi_0.4.4_amd64.deb",
       "mirrors": [
-        "https://github.com/traddo/mychan/releases/download/v0.4.3/chanxi_0.4.3_amd64.deb"
+        "https://github.com/traddo/mychan/releases/download/v0.4.4/chanxi_0.4.4_amd64.deb"
       ],
-      "size": 8706584,
-      "sha256": "b2303d32defb299f625d7f3856b9607b5d7cc81103bedca71cd5b5c735a63407"
+      "size": 8896760,
+      "sha256": "a6a80064cf42d1dc34d7073db661bd9c00e8a1c71f5714cdd6496b2273e9fe04"
     },
     "windows-x86_64": {
-      "name": "chanxi_0.4.3_x64-setup.exe",
-      "url": "https://gitee.com/doo8w/mychan/releases/download/v0.4.3/chanxi_0.4.3_x64-setup.exe",
+      "name": "chanxi_0.4.4_x64-setup.exe",
+      "url": "https://gitee.com/doo8w/mychan/releases/download/v0.4.4/chanxi_0.4.4_x64-setup.exe",
       "mirrors": [
-        "https://github.com/traddo/mychan/releases/download/v0.4.3/chanxi_0.4.3_x64-setup.exe"
+        "https://github.com/traddo/mychan/releases/download/v0.4.4/chanxi_0.4.4_x64-setup.exe"
       ],
-      "size": 6821514,
-      "sha256": "b3b3f2d7ec4019ff024559255628c8a33dffb1b4756f7a502dd1b19e599dc007"
+      "size": 6886491,
+      "sha256": "fb89b283e59cd996f1a8e6a758f7c80aebfd9804e5b64407fce2b5c631df9d10"
     }
   }
 }
