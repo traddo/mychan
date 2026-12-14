@@ -1,7 +1,7 @@
 {
   "version": "0.4.4",
   "notes": "K 线宽度记住了、托盘时弹系统通知、抓取图表不再过小、快捷键总表修正",
-  "pub_date": "2026-12-14T20:47:46Z",
+  "pub_date": "2026-12-15T04:47:46+08:00",
   "platforms": {
     "linux-x86_64": {
       "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRNG5vQThyam5LblFXcGpvVmEwbXVpSHNWS1A2SzRvVzJTVG9mRVRpU0VmTDBDQUthZ1lqcWI3NGo1enF1RkU4UzNrUmUwc3JBVGNERDBJZ25neU1EaXBveHZJbitmSkE0PQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3Mjc5NjU2CWZpbGU6Y2hhbnhpXzAuNC40X2FtZDY0LkFwcEltYWdlCjQ2QmViSkNNcWlHSzlpU2x1bTdEV0pFcUNJZEFSSkVDYWR4S3NsekNZOHFpSFZNaXlrdWxLTEgwTEJpb3FQZEtZalBvZGJuZWpGclB2ZEpRamJOeUN3PT0K",
