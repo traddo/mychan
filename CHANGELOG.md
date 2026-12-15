@@ -5,7 +5,7 @@
 
 ## 0.4.4（2026-12-15）
 
-这次发布 Windows、Linux 版；macOS 版仍是 0.4.3，稍后发布。
+Windows、Mac、Linux 同版（macOS 版同日稍晚发布）。
 
 **改进**
 
