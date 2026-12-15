@@ -3,6 +3,22 @@
   "notes": "K 线宽度记住了、托盘时弹系统通知、抓取图表不再过小、快捷键总表修正",
   "pub_date": "2026-12-15T04:47:46+08:00",
   "platforms": {
+    "darwin-aarch64": {
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRNG5vQThyam5LblVTVmpKVHduRlI5Q1M3SVRBWHA3Yk1oekR0aGZ4LzJleDZvZVFCUFBQOUp2ekFSSkNQU0U3N0tmZTdoWWpsRkVBbFUrdWJjTXVCdGpYTldVcGhDZFFBPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3Mjk2ODA2CWZpbGU6Y2hhbnhpXzAuNC40X2FhcmNoNjQuYXBwLnRhci5negoyekxMQ3hmcHdER0JnNmlLRFR1NUNkajRhdkZ3aS9ZM0NMQTVYSDB2bk1WMnF1RnZDSXJqenFTaHNuYTg3TlRkZHBScVZJdU1ubVFqSytxdVV3UXlDZz09Cg==",
+      "url": "https://gitee.com/doo8w/mychan/releases/download/v0.4.4/chanxi_0.4.4_aarch64.app.tar.gz"
+    },
+    "darwin-aarch64-app": {
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRNG5vQThyam5LblVTVmpKVHduRlI5Q1M3SVRBWHA3Yk1oekR0aGZ4LzJleDZvZVFCUFBQOUp2ekFSSkNQU0U3N0tmZTdoWWpsRkVBbFUrdWJjTXVCdGpYTldVcGhDZFFBPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3Mjk2ODA2CWZpbGU6Y2hhbnhpXzAuNC40X2FhcmNoNjQuYXBwLnRhci5negoyekxMQ3hmcHdER0JnNmlLRFR1NUNkajRhdkZ3aS9ZM0NMQTVYSDB2bk1WMnF1RnZDSXJqenFTaHNuYTg3TlRkZHBScVZJdU1ubVFqSytxdVV3UXlDZz09Cg==",
+      "url": "https://gitee.com/doo8w/mychan/releases/download/v0.4.4/chanxi_0.4.4_aarch64.app.tar.gz"
+    },
+    "darwin-x86_64": {
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRNG5vQThyam5LblpqMWljanNnOTB5MVNQbUdlaU1DeGZ4MGYrWWYrR2NCdG9YRGh6RkRsWmR6NWdTT0s0bkduMmF6ZWx0Q2pOcGdVQnJRSlIxdFNrVVVQZEY1ZTZueFFnPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3Mjk2ODA3CWZpbGU6Y2hhbnhpXzAuNC40X3g2NC5hcHAudGFyLmd6Ckg3VGVQQTAyVkpoMkFvQUdVZnNqUktTNFd3ZzdycTdwczNoc2puKzZxVHhnZTE2UjhWQWtkUVd1Qk5hUVlkcTE5N2RZRmZ4NFRwWmRod21RWDhYSkNnPT0K",
+      "url": "https://gitee.com/doo8w/mychan/releases/download/v0.4.4/chanxi_0.4.4_x64.app.tar.gz"
+    },
+    "darwin-x86_64-app": {
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRNG5vQThyam5LblpqMWljanNnOTB5MVNQbUdlaU1DeGZ4MGYrWWYrR2NCdG9YRGh6RkRsWmR6NWdTT0s0bkduMmF6ZWx0Q2pOcGdVQnJRSlIxdFNrVVVQZEY1ZTZueFFnPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3Mjk2ODA3CWZpbGU6Y2hhbnhpXzAuNC40X3g2NC5hcHAudGFyLmd6Ckg3VGVQQTAyVkpoMkFvQUdVZnNqUktTNFd3ZzdycTdwczNoc2puKzZxVHhnZTE2UjhWQWtkUVd1Qk5hUVlkcTE5N2RZRmZ4NFRwWmRod21RWDhYSkNnPT0K",
+      "url": "https://gitee.com/doo8w/mychan/releases/download/v0.4.4/chanxi_0.4.4_x64.app.tar.gz"
+    },
     "linux-x86_64": {
       "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRNG5vQThyam5LblFXcGpvVmEwbXVpSHNWS1A2SzRvVzJTVG9mRVRpU0VmTDBDQUthZ1lqcWI3NGo1enF1RkU4UzNrUmUwc3JBVGNERDBJZ25neU1EaXBveHZJbitmSkE0PQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3Mjc5NjU2CWZpbGU6Y2hhbnhpXzAuNC40X2FtZDY0LkFwcEltYWdlCjQ2QmViSkNNcWlHSzlpU2x1bTdEV0pFcUNJZEFSSkVDYWR4S3NsekNZOHFpSFZNaXlrdWxLTEgwTEJpb3FQZEtZalBvZGJuZWpGclB2ZEpRamJOeUN3PT0K",
       "url": "https://gitee.com/doo8w/mychan/releases/download/v0.4.4/chanxi_0.4.4_amd64.AppImage"
@@ -26,6 +42,24 @@
   },
   "mandatory": false,
   "installers": {
+    "darwin-aarch64": {
+      "name": "chanxi_0.4.4_aarch64.dmg",
+      "url": "https://gitee.com/doo8w/mychan/releases/download/v0.4.4/chanxi_0.4.4_aarch64.dmg",
+      "mirrors": [
+        "https://github.com/traddo/mychan/releases/download/v0.4.4/chanxi_0.4.4_aarch64.dmg"
+      ],
+      "size": 10120654,
+      "sha256": "993f6a6bde4f83cb5b03cf01fb90f802f7ced070c9df4e68575b12ff1d958b47"
+    },
+    "darwin-x86_64": {
+      "name": "chanxi_0.4.4_x64.dmg",
+      "url": "https://gitee.com/doo8w/mychan/releases/download/v0.4.4/chanxi_0.4.4_x64.dmg",
+      "mirrors": [
+        "https://github.com/traddo/mychan/releases/download/v0.4.4/chanxi_0.4.4_x64.dmg"
+      ],
+      "size": 10807255,
+      "sha256": "3b952508fbcee692f796701607079c1de64cd9f37fb2618b19c88899427efc89"
+    },
     "linux-x86_64-appimage": {
       "name": "chanxi_0.4.4_amd64.AppImage",
       "url": "https://gitee.com/doo8w/mychan/releases/download/v0.4.4/chanxi_0.4.4_amd64.AppImage",
