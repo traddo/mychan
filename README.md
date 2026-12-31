@@ -13,6 +13,8 @@
 **装好就能看 A 股**：没装通达信，在「数据导航」里输入代码或名字，就能用 A 股公开行情下载，不用登录。
 在交易时段，正在看的 A 股图每分钟自己接上新 K 线，「雷达」把各个市场新出的结构事件列在右边一栏。
 
+**手上有 CSV，直接选文件**：自己认是哪只、哪里的时间，认不准才问一句。
+
 **还能拿自己的数据练**：盲练随机抽一段，不告诉你是哪只、哪天，画框模拟下单，下过的单都记进账本。
 
 **Windows 版还能在通达信里直接用**：切换股票，缠析图表跟着换成这只股票的分解；
@@ -24,7 +26,7 @@
 
 ## 下载
 
-版本：v0.4.6｜发布日期：2026-12-28
+版本：v0.4.7｜发布日期：2026-12-31
 
 到 [Releases](../../releases) 取最新版。**装上就能用**，分解引擎随包附带，
 不用另外配置任何东西。
@@ -32,13 +34,13 @@
 > 点下表里的链接直接下载。（[Releases](../../releases) 页面里那一堆 `.zip` 和 `.sig`
 > 是应用自动更新用的，不用管。）
 
-| 你的系统 | 点击下载（v0.4.6） |
+| 你的系统 | 点击下载（v0.4.7） |
 |---|---|
-| Windows 10 及以上 | [chanxi_0.4.6_x64-setup.exe](https://gitee.com/doo8w/mychan/releases/download/v0.4.6/chanxi_0.4.6_x64-setup.exe) ｜ [GitHub 镜像](https://github.com/traddo/mychan/releases/download/v0.4.6/chanxi_0.4.6_x64-setup.exe) |
-| macOS（2020 年后的 Mac，M1/M2/M3…） | [chanxi_0.4.6_aarch64.dmg](https://gitee.com/doo8w/mychan/releases/download/v0.4.6/chanxi_0.4.6_aarch64.dmg) ｜ [GitHub 镜像](https://github.com/traddo/mychan/releases/download/v0.4.6/chanxi_0.4.6_aarch64.dmg) |
-| macOS（更早的 Intel Mac） | [chanxi_0.4.6_x64.dmg](https://gitee.com/doo8w/mychan/releases/download/v0.4.6/chanxi_0.4.6_x64.dmg) ｜ [GitHub 镜像](https://github.com/traddo/mychan/releases/download/v0.4.6/chanxi_0.4.6_x64.dmg) |
-| Linux（Ubuntu / Debian 等） | [chanxi_0.4.6_amd64.deb](https://gitee.com/doo8w/mychan/releases/download/v0.4.6/chanxi_0.4.6_amd64.deb) ｜ [GitHub 镜像](https://github.com/traddo/mychan/releases/download/v0.4.6/chanxi_0.4.6_amd64.deb) |
-| Linux（其他发行版，免安装） | [chanxi_0.4.6_amd64.AppImage](https://gitee.com/doo8w/mychan/releases/download/v0.4.6/chanxi_0.4.6_amd64.AppImage) ｜ [GitHub 镜像](https://github.com/traddo/mychan/releases/download/v0.4.6/chanxi_0.4.6_amd64.AppImage) |
+| Windows 10 及以上 | [chanxi_0.4.7_x64-setup.exe](https://gitee.com/doo8w/mychan/releases/download/v0.4.7/chanxi_0.4.7_x64-setup.exe) ｜ [GitHub 镜像](https://github.com/traddo/mychan/releases/download/v0.4.7/chanxi_0.4.7_x64-setup.exe) |
+| macOS（2020 年后的 Mac，M1/M2/M3…） | [chanxi_0.4.7_aarch64.dmg](https://gitee.com/doo8w/mychan/releases/download/v0.4.7/chanxi_0.4.7_aarch64.dmg) ｜ [GitHub 镜像](https://github.com/traddo/mychan/releases/download/v0.4.7/chanxi_0.4.7_aarch64.dmg) |
+| macOS（更早的 Intel Mac） | [chanxi_0.4.7_x64.dmg](https://gitee.com/doo8w/mychan/releases/download/v0.4.7/chanxi_0.4.7_x64.dmg) ｜ [GitHub 镜像](https://github.com/traddo/mychan/releases/download/v0.4.7/chanxi_0.4.7_x64.dmg) |
+| Linux（Ubuntu / Debian 等） | [chanxi_0.4.7_amd64.deb](https://gitee.com/doo8w/mychan/releases/download/v0.4.7/chanxi_0.4.7_amd64.deb) ｜ [GitHub 镜像](https://github.com/traddo/mychan/releases/download/v0.4.7/chanxi_0.4.7_amd64.deb) |
+| Linux（其他发行版，免安装） | [chanxi_0.4.7_amd64.AppImage](https://gitee.com/doo8w/mychan/releases/download/v0.4.7/chanxi_0.4.7_amd64.AppImage) ｜ [GitHub 镜像](https://github.com/traddo/mychan/releases/download/v0.4.7/chanxi_0.4.7_amd64.AppImage) |
 
 国内用左边的链接（Gitee）更快；打不开时用右边的 GitHub 镜像。
 
@@ -69,7 +71,7 @@ Windows 安装包未购买代码签名证书，可能遇到两种情况，都是
 ## 怎么用
 
 第一次打开会自动出现「数据导航」，选好市场，照着提示走，第一张图好了就能看。
-升级上来的不自动弹，点上方的「数据导航」打开。
+升级上来、已经有数据的不自动弹，点上方的「数据导航」打开。
 
 ### 数据从哪里来
 
@@ -79,11 +81,11 @@ Windows 安装包未购买代码签名证书，可能遇到两种情况，都是
 |---|---|
 | A 股 | **A 股公开行情**：输入代码或名字下载，不用通达信，不用登录；一般有最近几个月。**通达信**：读本机的 1 分钟数据，每只最多最近 730 天，先在通达信里下好 |
 | 黄金、海外指数、外汇 | 接上你自己的 **MT4 / MT5**，或填你自己的 OANDA 令牌，或导入 MT4 的历史文件 |
-| 其他 | **自备 CSV**，列名自动识别 |
+| 自己的文件 | **CSV**：点「A 股」或「全球市场」旁边的「＋」直接选，要 1 分钟的；通达信、MT4、MT5 导出来的能直接选 |
 
 - 用 A 股公开行情时，你的电脑会直接连行情服务器：找股票时取一份股票名单，下载和看图时发出那只股票的代码。
 - 接 MT4 / MT5 只读行情，不会下单，行情只传给你自己电脑上的缠析。Linux 上只能收 MT5。
-- OANDA 这一路，0.4.6 还没有用真实账户连过。连不上，或者有不对的地方，请告诉我们。
+- OANDA 这一路，目前只用模拟账户试过，还没有用真实账户连过。连不上，或者有不对的地方，请告诉我们。
 - A 股个股放在「股票池」里，目前最多 **20 只**，具体以软件里显示的为准；指数、外汇和 CSV 不占。
 
 ### 看图
@@ -91,18 +93,19 @@ Windows 安装包未购买代码签名证书，可能遇到两种情况，都是
 - **今日分解、大盘分解**：打开就能看，不用登录。大盘分解默认列着上证指数、深证成指、创业板指、沪深300、科创50。
 - **A 股、全球市场**：看你自己的品种，各在各的板块。一窗可以看两只或四只，也可以按日期看一段；画线和笔记都存在本机。
 - **A 股图在交易时段实时更新**：「A 股」和大盘分解里，正在看的图每分钟接上新 K 线，从通达信导入的也一样。默认打开，可以在「设置 → 数据源」里关掉。
+- **成交量分布**：在 A 股图上点一段走势，看它在哪些价位成交得多，左边是跌的分钟，右边是涨的分钟。
 - **雷达**：点右上角「雷达」，股票池、大盘和全球市场里新出的结构事件，都列在右边一栏；点一条，打开那张图，停在那一根。打开过就一直盯着，点「不盯了」才停。
 - **全球市场**：左侧的板块，每个品种下面写着行情从哪里来。
 
 ### 学习 —— 看分解好的片段
 
-打开精选行情片段，配合 `Ctrl+P` 渐进显示，走势与中枢随 K 线一根根推进而逐步长出来——
+打开精选行情片段，配合 `Ctrl+P` 渐进回放，走势与中枢随 K 线一根根推进而逐步长出来——
 **看到的时刻，就是当时真能判定的时刻**。右边栏的「事件」逐条讲解出了什么结构变化，「解盘」写出现在走到哪一步、接下来看什么。
 
 ### 分解练习 —— 自己动手划
 
 **线段作为已知条件给你**，走势和中枢自己画，画完对答案、自动打分。
-作答时结构显示快捷键会被关掉，不能直接把答案调出来看。（0.4.6 以前叫「练习」）
+作答时结构显示快捷键会被关掉，不能直接把答案调出来看。
 
 ### 盲练与账本 —— 拿自己的数据练
 
@@ -113,7 +116,7 @@ Windows 安装包未购买代码签名证书，可能遇到两种情况，都是
 ### 图上的结构事件
 
 1 分钟数据的图上，K 线下方用小圆点标出结构事件，颜色取这根上最高级别事件的级别色。
-鼠标停在圆点上看事件说明，点圆点钉住事件窗，指着其中一行加亮对应结构；`Ctrl+E` 开关。
+看 A 股、全球市场和学习片段时，点圆点，右边栏「事件」翻到那一刻；今日分解、大盘分解里，鼠标停在圆点上看说明。`Ctrl+E` 开关。
 要看哪些事件，在「设置 → 雷达事件」里按级别、类型、事件勾选，App 和通达信插件共用这份勾选。分解练习里不显示。
 
 事件只描述结构变化，不构成任何操作提示。
